@@ -523,11 +523,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/kalisvaartl/Documents/UU/4. GRAPHICS/Graphics Practical Assignment/INFOGRTemplate/INFOGRTemplate.csproj",
+      "projectUniqueName": "/Users/kalisvaartl/Documents/UU/4. GRAPHICS/RAYTRACE/graphics-practicum/INFOGRTemplate/INFOGRTemplate.csproj",
       "projectName": "INFOGRTemplate",
-      "projectPath": "/Users/kalisvaartl/Documents/UU/4. GRAPHICS/Graphics Practical Assignment/INFOGRTemplate/INFOGRTemplate.csproj",
+      "projectPath": "/Users/kalisvaartl/Documents/UU/4. GRAPHICS/RAYTRACE/graphics-practicum/INFOGRTemplate/INFOGRTemplate.csproj",
       "packagesPath": "/Users/kalisvaartl/.nuget/packages/",
-      "outputPath": "/Users/kalisvaartl/Documents/UU/4. GRAPHICS/Graphics Practical Assignment/INFOGRTemplate/obj/",
+      "outputPath": "/Users/kalisvaartl/Documents/UU/4. GRAPHICS/RAYTRACE/graphics-practicum/INFOGRTemplate/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/kalisvaartl/.nuget/NuGet/NuGet.Config"
